@@ -1,6 +1,9 @@
 {
   "baseUrl": "https://lcbridge.app",
   "property": "sc-domain:lcbridge.app",
+  "externalShareLinks": {
+    "Abhinav/index.html": "https://lc-bridge-portfolio.vibepreview.app/"
+  },
   "internalPaths": {
     "404.html": "Error page, not a search destination",
     "brand/*": "Internal brand reference",

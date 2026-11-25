@@ -122,6 +122,23 @@ class SearchSyncTests(unittest.TestCase):
                                            '<meta http-equiv="refresh" content="0;url=/gone">')
         self.assertEqual(sync.run(self.root, True), 1)
 
+    def test_external_share_link_stays_out_of_search_discovery(self):
+        target = 'https://portfolio.example.com/'
+        path = 'Abhinav/index.html'
+        self.policy['externalShareLinks'] = {path: target}
+        (self.root / 'data/search-policy.json').write_text(json.dumps(self.policy))
+        source = self.root / path
+        source.parent.mkdir()
+        stub = (f'<link rel="canonical" href="{target}">'
+                f'<meta http-equiv="refresh" content="0;url={target}">'
+                f'<a href="{target}">Open portfolio</a>')
+        source.write_text(stub)
+        self.assertEqual(sync.run(self.root, True), 1)
+        source.write_text(stub + '<meta name="robots" content="noindex,follow">')
+        self.assertEqual(sync.run(self.root, True), 0)
+        self.assertNotIn('/Abhinav/', (self.root / 'sitemap.xml').read_text())
+        self.assertEqual(self.manifest()['redirects'], [])
+
     def test_deletion_requires_an_explicit_retirement(self):
         self.page('index.html', '/', '<a href="/old">Old</a>')
         self.page('old.html', '/old')

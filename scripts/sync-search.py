@@ -87,6 +87,7 @@ def last_changed(root, path):
 
 def inventory(root, policy):
     base = policy['baseUrl']
+    external_share_links = policy.get('externalShareLinks', {})
     pages, redirects, errors = {}, [], []
     previous_path = root / 'search-manifest.json'
     previous = json.loads(previous_path.read_text()) if previous_path.exists() else {}
@@ -99,6 +100,10 @@ def inventory(root, policy):
         source = path.read_text()
         page = Page(source)
         url = base + route(relative)
+        share_target = external_share_links.get(relative)
+        if share_target and page.refresh is None:
+            errors.append(f'External share link requires an immediate redirect: {relative}')
+            continue
         if page.refresh is not None:
             match = re.fullmatch(r'\s*0\s*;\s*url\s*=\s*(.+?)\s*', page.refresh, re.I)
             if not match:
@@ -107,6 +112,11 @@ def inventory(root, policy):
             target = urljoin(url, match.group(1).strip('"\''))
             if page.canonicals != [target]:
                 errors.append(f'Redirect/canonical disagreement: {relative}')
+            if share_target:
+                if (target != share_target or target not in page.links
+                        or not any(re.search(r'\bnoindex\b', rule) for rule in page.robots)):
+                    errors.append(f'External share link requires its approved target, fallback link, and noindex: {relative}')
+                continue
             redirects.append({'from': url, 'to': target})
             continue
         if page.canonicals != [url]:
@@ -155,6 +165,9 @@ def inventory(root, policy):
     for redirect in redirects:
         if redirect['to'] not in pages:
             errors.append(f'Redirect targets missing/internal/redirect page: {redirect}')
+    for relative in external_share_links:
+        if not (root / relative).is_file():
+            errors.append(f'External share link points to a missing source file: {relative}')
     removed = sorted(set(prior) - set(pages))
     for url in removed:
         # A deleted page is valid. A changed path with a replacement needs a redirect.
