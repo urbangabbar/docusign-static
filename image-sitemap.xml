@@ -314,6 +314,24 @@
     <image:image>
       <image:loc>https://lcbridge.app/assets/og-docusign.png</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://lcbridge.app/docusign-integration/docs/field-mapping/media/01-open-template.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://lcbridge.app/docusign-integration/docs/field-mapping/media/02-sample-contact.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://lcbridge.app/docusign-integration/docs/field-mapping/media/03-document-preview.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://lcbridge.app/docusign-integration/docs/field-mapping/media/04-field-picker.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://lcbridge.app/docusign-integration/docs/field-mapping/media/06-sync-direction.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://lcbridge.app/docusign-integration/docs/field-mapping/media/07-save-template.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://lcbridge.app/docusign-integration/docs/getting-started/</loc>
