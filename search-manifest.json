@@ -363,12 +363,18 @@
       "url": "https://lcbridge.app/docusign-integration/docs/field-mapping/",
       "title": "GoHighLevel DocuSign Field Mapping & Answer Sync | LC Bridge",
       "description": "Map GoHighLevel contact fields to DocuSign templates and sync mapped signer-entered answers after completion. Review configuration and field behavior.",
-      "contentHash": "01dc4deeee33b5f478feebd2f65d33d8e9aea32b0b5cb4746da6a4075dde8b23",
-      "lastmod": "2026-10-26",
+      "contentHash": "7d66f0029adbf3f5834e0430f686a60f4a820d8e783434fda49db413e4b53273",
+      "lastmod": "2026-12-11",
       "images": [
         "https://lcbridge.app/assets/docusign-logo.svg",
         "https://lcbridge.app/assets/lcbridge-lockup-black.svg",
-        "https://lcbridge.app/assets/og-docusign.png"
+        "https://lcbridge.app/assets/og-docusign.png",
+        "https://lcbridge.app/docusign-integration/docs/field-mapping/media/01-open-template.jpg",
+        "https://lcbridge.app/docusign-integration/docs/field-mapping/media/02-sample-contact.jpg",
+        "https://lcbridge.app/docusign-integration/docs/field-mapping/media/03-document-preview.jpg",
+        "https://lcbridge.app/docusign-integration/docs/field-mapping/media/04-field-picker.jpg",
+        "https://lcbridge.app/docusign-integration/docs/field-mapping/media/06-sync-direction.jpg",
+        "https://lcbridge.app/docusign-integration/docs/field-mapping/media/07-save-template.jpg"
       ]
     },
     {
