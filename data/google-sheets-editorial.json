@@ -9,7 +9,7 @@
     "sections": [
       {
         "title": "Choose the direction before the tool",
-        "body": "<p>“Connect” can mean three different things. You might want CRM records in a sheet, new spreadsheet rows in the CRM, or edits to existing CRM records. Write that direction down first. A tool that appends a row after a form submission does not automatically provide an existing customer list or a clean update path back to the original record.</p><p>Also decide whether you need the current state or an event history. Today’s opportunity stage cannot reveal every stage a deal passed through last month. A connector cannot recover history that its source never supplied.</p>"
+        "body": "<p>“Connect” can mean three different things. You might want CRM records in a sheet, new spreadsheet rows in the CRM, or edits to existing CRM records. Write that direction down first. A tool that appends a row after a form submission does not automatically provide an existing customer list or a clean update path back to the original record.</p><p>Also decide whether you need the current state or an event history. Today’s opportunity stage cannot reveal every stage a deal passed through last month. A connector cannot recover history that its source never supplied.</p><p>For the product walkthrough, see <a href=\"/google-sheets-integration/\">how to connect GoHighLevel to Google Sheets</a> with LC Bridge.</p>"
       },
       {
         "title": "Match the method to the actual job",
@@ -74,7 +74,7 @@
       },
       {
         "title": "Replace repeated file work with an intentional import",
-        "body": "<p>A CSV is often enough for one meeting. It becomes maintenance work when the same report needs another export every day. LC Bridge’s early-access workflow is designed around selecting fields, previewing rows, and saving the import to a worksheet with a refresh schedule.</p><p>Every source transfer adds usage under the planned pricing model. Narrow the source to useful records and choose the refresh frequency deliberately. Explore the sample report first, then use the waitlist to request access to the connected workflow.</p>"
+        "body": "<p>A CSV is often enough for one meeting. It becomes maintenance work when the same report needs another export every day. LC Bridge’s early-access workflow is designed around selecting fields, previewing rows, and saving the import to a worksheet with a refresh schedule.</p><p>For recurring contact exports from <a href=\"/google-sheets-integration/\">GoHighLevel to Google Sheets</a>, use a saved import.</p><p>Every source transfer adds usage under the planned pricing model. Narrow the source to useful records and choose the refresh frequency deliberately. Explore the sample report first, then use the waitlist to request access to the connected workflow.</p>"
       }
     ],
     "related": [
@@ -119,7 +119,7 @@
       },
       {
         "title": "Use reviewed updates for an established worksheet relationship",
-        "body": "<p>LC Bridge’s sample journey starts with records already associated with their CRM IDs. You edit eligible worksheet fields, open Preview changes, inspect Export Preview, and explicitly confirm the proposed updates. The website does not promise general new-contact creation through that reviewed-update journey.</p><p>For new contacts, the native CSV workflow remains a useful method. For recurring analysis and controlled edits to an existing dataset, inspect the LC Bridge previews and request early access. Keeping the two jobs distinct makes both workflows easier to verify.</p>"
+        "body": "<p>LC Bridge’s sample journey starts with records already associated with their CRM IDs. You edit eligible worksheet fields, open Preview changes, inspect Export Preview, and explicitly confirm the proposed updates. The website does not promise general new-contact creation through that reviewed-update journey.</p><p>If instead you want to <a href=\"/google-sheets-integration/\">connect GoHighLevel to Google Sheets</a> and bring CRM records into a sheet, see the integration overview.</p><p>For new contacts, the native CSV workflow remains a useful method. For recurring analysis and controlled edits to an existing dataset, inspect the LC Bridge previews and request early access. Keeping the two jobs distinct makes both workflows easier to verify.</p>"
       }
     ],
     "related": [
@@ -151,7 +151,7 @@
       },
       {
         "title": "Bring enough fields to explain a deal",
-        "body": "<p>A useful working set includes the opportunity ID, title, pipeline, stage, status, owner, value, currency, created date, and qualifying status date. Add selected custom fields when your team uses them to make a decision. Preserve missing owners and missing values explicitly.</p><p>Separate fields that describe the current record from fields that describe an observed event. The current stage says where a deal is now. A stage-entry timestamp describes a particular transition only when the source provides that meaning.</p>"
+        "body": "<p>A useful working set includes the opportunity ID, title, pipeline, stage, status, owner, value, currency, created date, and qualifying status date. Add selected custom fields when your team uses them to make a decision. Preserve missing owners and missing values explicitly.</p><p>The <a href=\"/google-sheets-integration/\">GoHighLevel to Google Sheets</a> integration imports opportunities with pipeline, stage and amount.</p><p>Separate fields that describe the current record from fields that describe an observed event. The current stage says where a deal is now. A stage-entry timestamp describes a particular transition only when the source provides that meaning.</p>"
       },
       {
         "title": "Use the pipeline sample to inspect the result",
@@ -286,7 +286,7 @@
     "sections": [
       {
         "title": "Choose freshness from the reporting decision",
-        "body": "<p>A daily operating review, a weekly client meeting, and a live sales handoff have different freshness needs. Start by writing down who reads the sheet and when. Then choose the least frequent schedule that still supports that work.</p><p>“Always current” is not a precise requirement. Specify the expected refresh interval and make the last successful transfer visible. A report viewed at noon should not look like a noon snapshot if its source last refreshed the previous evening.</p>"
+        "body": "<p>A daily operating review, a weekly client meeting, and a live sales handoff have different freshness needs. Start by writing down who reads the sheet and when. Then choose the least frequent schedule that still supports that work.</p><p>“Always current” is not a precise requirement. Specify the expected refresh interval and make the last successful transfer visible. A report viewed at noon should not look like a noon snapshot if its source last refreshed the previous evening.</p><p>To <a href=\"/google-sheets-integration/\">connect GoHighLevel to Google Sheets</a> for scheduled reports, start from the integration overview.</p>"
       },
       {
         "title": "Scope the data before scheduling it",
@@ -371,7 +371,7 @@
     "sections": [
       {
         "title": "Start with the questions for the next sales meeting",
-        "body": "<p>How much open value is in each stage? Which deals need attention? How much has been won against the chosen target? Those questions need different views of the data. A single funnel picture cannot answer all three well.</p><p>Use a current-stage chart for today’s open opportunities. Use qualifying won outcomes and a configured target for progress. Keep the underlying deal table close enough that a manager can inspect a surprising number.</p>"
+        "body": "<p>How much open value is in each stage? Which deals need attention? How much has been won against the chosen target? Those questions need different views of the data. A single funnel picture cannot answer all three well.</p><p>Use a current-stage chart for today’s open opportunities. Use qualifying won outcomes and a configured target for progress. Keep the underlying deal table close enough that a manager can inspect a surprising number.</p><p>Start by connecting <a href=\"/google-sheets-integration/\">GoHighLevel to Google Sheets</a>.</p>"
       },
       {
         "title": "Keep one row per opportunity",
@@ -416,7 +416,7 @@
       },
       {
         "title": "Recurring imports solve a dataset job",
-        "body": "<p>A saved import starts with an object, selected fields, filters, and a destination. It is intended to make that dataset repeatable. A reporting template can then use the delivered rows with defined metric grain, date rules, and missing-data behavior.</p><p>That does not make a dedicated connector universally better. For a simple event log, a native action may be enough. For several reports sharing an evolving set of contacts and opportunities, repeated manual workflow assembly may require more upkeep.</p>"
+        "body": "<p>A saved import starts with an object, selected fields, filters, and a destination. It is intended to make that dataset repeatable. A reporting template can then use the delivered rows with defined metric grain, date rules, and missing-data behavior.</p><p>See how LC Bridge handles <a href=\"/google-sheets-integration/\">GoHighLevel to Google Sheets</a> reporting.</p><p>That does not make a dedicated connector universally better. For a simple event log, a native action may be enough. For several reports sharing an evolving set of contacts and opportunities, repeated manual workflow assembly may require more upkeep.</p>"
       },
       {
         "title": "Compare the jobs in concrete terms",
