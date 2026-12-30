@@ -39,8 +39,8 @@
       "url": "https://lcbridge.app/blog/connect-gohighlevel-google-sheets/",
       "title": "How to connect GoHighLevel to Google Sheets: methods and tradeoffs | LC Bridge",
       "description": "Choose a GoHighLevel Google Sheets connection for a one-time export, workflow rows, recurring reports, or reviewed updates.",
-      "contentHash": "8af52856a513ac2f83ff1657024ef6e3c7cf1074cc35acb120942883ee0bd651",
-      "lastmod": "2026-10-26",
+      "contentHash": "3b2aa48a1105d464929eeb18bfc3fbcf8d1424744d9f0806ac894b0a8fcc2b85",
+      "lastmod": "2026-12-30",
       "images": [
         "https://lcbridge.app/assets/google-sheets/social.png",
         "https://lcbridge.app/assets/lcbridge-lockup-black.svg"
@@ -50,8 +50,8 @@
       "url": "https://lcbridge.app/blog/export-gohighlevel-contacts-google-sheets/",
       "title": "Export GoHighLevel contacts to Google Sheets | LC Bridge",
       "description": "Move GoHighLevel contacts into Google Sheets with a native CSV export, then plan fields, identity, cleanup, and recurring reporting.",
-      "contentHash": "e3ae58c926042ee759e8a3863ba2de9ab737d792096aaf5820b4b14265bec8a8",
-      "lastmod": "2026-10-26",
+      "contentHash": "f3acc8123afe521e5e1939bc98a2799325e6d3f7471c174f2ef766c6e5a468cb",
+      "lastmod": "2026-12-30",
       "images": [
         "https://lcbridge.app/assets/google-sheets/social.png",
         "https://lcbridge.app/assets/lcbridge-lockup-black.svg"
@@ -61,8 +61,8 @@
       "url": "https://lcbridge.app/blog/export-gohighlevel-opportunities-google-sheets/",
       "title": "Export GoHighLevel opportunities to Google Sheets | LC Bridge",
       "description": "Plan a GoHighLevel opportunity export with stable IDs, pipeline fields, status dates, currency, and honest dashboard definitions.",
-      "contentHash": "acea09dbd0f4d5a509fe2706899c2001e7f477a9ad6fb63aae0cf25c045084ca",
-      "lastmod": "2026-10-26",
+      "contentHash": "a885740b2f6dc2643818ea8bfc46d12616b155d2fce2a409c9de0501c536f871",
+      "lastmod": "2026-12-30",
       "images": [
         "https://lcbridge.app/assets/google-sheets/social.png",
         "https://lcbridge.app/assets/lcbridge-lockup-black.svg"
@@ -134,8 +134,8 @@
       "url": "https://lcbridge.app/blog/gohighlevel-native-google-sheets-vs-crm-imports/",
       "title": "GoHighLevel’s native Google Sheets actions versus recurring CRM imports | LC Bridge",
       "description": "For GoHighLevel: Compare native spreadsheet workflow actions with dataset imports and report templates, based on the direction and shape of your workflow.",
-      "contentHash": "40ad383165445741b6b98089063084d0f904e5cb4149ebbab200aef864d29f30",
-      "lastmod": "2026-10-26",
+      "contentHash": "138d44748d3c2be965b2404d0b07cfa3d879038d6fd02b57ea3509e015b9dc1c",
+      "lastmod": "2026-12-30",
       "images": [
         "https://lcbridge.app/assets/google-sheets/social.png",
         "https://lcbridge.app/assets/lcbridge-lockup-black.svg"
@@ -145,8 +145,8 @@
       "url": "https://lcbridge.app/blog/gohighlevel-pipeline-dashboard-google-sheets/",
       "title": "Build a GoHighLevel sales pipeline dashboard in Google Sheets | LC Bridge",
       "description": "For GoHighLevel: Use a pipeline dashboard with current-stage value, target progress, owner filters, and deal-level follow-up records.",
-      "contentHash": "8deb0f66072239e30bb62c7c36484b1d8a8e8a7ec41282eab2d987a3c9942b56",
-      "lastmod": "2026-10-26",
+      "contentHash": "f1e385d288a602a95f09562a199ddf089ecec8be1d2e0be25c595cff10ea2411",
+      "lastmod": "2026-12-30",
       "images": [
         "https://lcbridge.app/assets/google-sheets/social.png",
         "https://lcbridge.app/assets/lcbridge-lockup-black.svg"
@@ -167,8 +167,8 @@
       "url": "https://lcbridge.app/blog/import-google-sheets-contacts-gohighlevel/",
       "title": "Import contacts from Google Sheets into GoHighLevel | LC Bridge",
       "description": "Prepare a Google Sheets contact list for native CSV import into GoHighLevel, including mapping, identity, duplicates, and verification.",
-      "contentHash": "bba5fdc5e6863cb777a5c2ce9b400e4a438ce3e1ed209af9b0b2091723df2bb5",
-      "lastmod": "2026-10-26",
+      "contentHash": "f704d8bd8b15ab536819ca2bfe98b8f8addba7126b1f7cef74528d526bd4f403",
+      "lastmod": "2026-12-30",
       "images": [
         "https://lcbridge.app/assets/google-sheets/social.png",
         "https://lcbridge.app/assets/lcbridge-lockup-black.svg"
@@ -178,8 +178,8 @@
       "url": "https://lcbridge.app/blog/",
       "title": "GoHighLevel Integration Guides & Playbooks | LC Bridge",
       "description": "Practical GoHighLevel guides from LC Bridge: API integrations, DocuSign workflows, e-signatures and AI agents, with product examples and setup documentation.",
-      "contentHash": "e28742b1b7530e6b60c9f1bbbeeefcf8cabb5cd4c2b72f60462b7bec1837ce97",
-      "lastmod": "2026-10-26",
+      "contentHash": "db9ce3ee7a699ae8b5b8c7fb9d8f1d3beeaa731121d6d30afcbfe8ed2d55171d",
+      "lastmod": "2026-12-30",
       "images": [
         "https://lcbridge.app/assets/lcbridge-lockup-black.svg"
       ]
@@ -188,8 +188,8 @@
       "url": "https://lcbridge.app/blog/schedule-gohighlevel-exports-google-sheets/",
       "title": "Schedule GoHighLevel data exports to Google Sheets | LC Bridge",
       "description": "Choose a useful refresh cadence for GoHighLevel reporting, scope the transferred records, and understand per-execution usage.",
-      "contentHash": "52acd0b588c77e20a29ad76ca8a703088305c123335e82ca662c8c43d76fa36b",
-      "lastmod": "2026-10-26",
+      "contentHash": "fc60f6c6d0d7baba57bedd364c202d8cc46105fb2ba0fcef4457871e9a1010e6",
+      "lastmod": "2026-12-30",
       "images": [
         "https://lcbridge.app/assets/google-sheets/social.png",
         "https://lcbridge.app/assets/lcbridge-lockup-black.svg"
@@ -630,8 +630,8 @@
       "url": "https://lcbridge.app/google-sheets-integration/docs/",
       "title": "Google Sheets Integration Docs for GoHighLevel | LC Bridge",
       "description": "For GoHighLevel: Read guides to CRM imports, custom fields, reviewed updates, report setup, refresh schedules, and troubleshooting for LC Bridge Google Sheets early access.",
-      "contentHash": "1e0dee6f7788388fcd1e46541623eb9b3da2825b7330e81627c6227e8979e871",
-      "lastmod": "2026-10-26",
+      "contentHash": "4cfa0569704c3308861c8e829929e570e96ef2c6843e0d780bbe984714e47495",
+      "lastmod": "2026-12-30",
       "images": [
         "https://lcbridge.app/assets/google-sheets/social.png",
         "https://lcbridge.app/assets/lcbridge-lockup-black.svg"
@@ -672,15 +672,11 @@
     },
     {
       "url": "https://lcbridge.app/google-sheets-integration/",
-      "title": "GoHighLevel Google Sheets Integration | LC Bridge",
-      "description": "Your GoHighLevel reports, ready in Google Sheets: scheduled imports, 25 report templates, ad and billing integrations, bulk actions and white-label for client sub-accounts. Get early access.",
-      "contentHash": "dcbd80cf8860e91cf2e925a9d41f3d5a9b193dd7759ff38fdf59c9dbf8398300",
-      "lastmod": "2026-10-26",
+      "title": "GoHighLevel to Google Sheets: Connect, Sync & Report",
+      "description": "How to connect GoHighLevel to Google Sheets: scheduled imports of contacts, opportunities and pipelines, 25 report templates and reviewed updates.",
+      "contentHash": "307351058476e66b0d78fca070c3cd68be33ca00ba7d621a8e0ee2c6422dec65",
+      "lastmod": "2026-12-30",
       "images": [
-        "https://lcbridge.app/assets/google-sheets/levelup/ev-ads.jpg",
-        "https://lcbridge.app/assets/google-sheets/levelup/ev-bulk.jpg",
-        "https://lcbridge.app/assets/google-sheets/levelup/ev-import.jpg",
-        "https://lcbridge.app/assets/google-sheets/levelup/ev-reports.jpg",
         "https://lcbridge.app/assets/google-sheets/levelup/in-sheets.jpg",
         "https://lcbridge.app/assets/google-sheets/levelup/logos/callrail.png",
         "https://lcbridge.app/assets/google-sheets/levelup/logos/facebook.png",
@@ -718,8 +714,8 @@
       "url": "https://lcbridge.app/google-sheets-integration/pricing/",
       "title": "GoHighLevel Google Sheets Pricing | LC Bridge",
       "description": "For GoHighLevel: Pay per record synced. 250 transfers included monthly, then graduated rates from the first 1.5¢ band. Or choose Unlimited at $59 a month.",
-      "contentHash": "80189b5b8d0a183dc723fe52987c0bc6a6b369a19b83f22ae128ef51045410b9",
-      "lastmod": "2026-10-26",
+      "contentHash": "725158f009ad9e9e5a95dd3339c4affdaabbc842d3dc20c0a62ad9776641adbd",
+      "lastmod": "2026-12-30",
       "images": [
         "https://lcbridge.app/assets/google-sheets/social.png",
         "https://lcbridge.app/assets/lcbridge-lockup-black.svg"
